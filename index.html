@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estacionamento</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="script.js"></script>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <h1>Mapa do Estacionamento</h1>
+    <button id="logout">Sair</button>
+  </header>
+
+  <main>
+    <section id="status">
+      <p>Vagas Livres: <span id="livres">0</span></p>
+      <p>Vagas Ocupadas: <span id="ocupadas">0</span></p>
+    </section>
+
+    <section id="parking"></section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Sistema de Estacionamento</p>
+  </footer>
+</body>
+</html>
